@@ -2,7 +2,7 @@ my llm conversations:
 
 Me:
 
-I am making a ski resort website that compares five resorts in Vermont. I need information for each resort including its name, ticket price, snow conditions, snowfall, weather, crowds, and distance from Burlington, Vermont. What would be a good way to organize all of this information in Python? I want to be able to use the information later to compare the resorts.
+I am making a ski resort website that compares resorts in Vermont. I need information for each resort including its name, ticket price, snow conditions, snowfall, weather, crowds, and distance from Burlington Vermont, what would you recommend
 
 ChatGPT:
 
@@ -18,7 +18,7 @@ You could also add scoring information to each dictionary if you want to rank th
 
 Me:
 
-I want my website to give each resort an overall score out of 100. I am using five categories: ticket price out of 10, snow conditions out of 35, weather out of 20, crowds out of 15, and distance out of 20. What would be the easiest way to calculate the total score without repeating the calculation throughout my program?
+I want my website to give each resort an overall score out of 100. I am using five categories ticket price out of 10, snow conditions out of 35, weather out of 20, crowds out of 15, and distance out of 20. What would be the easiest way to calculate the total score without repeating the calculation throughout my program?
 
 ChatGPT:
 
@@ -34,7 +34,7 @@ Think about how you could use the dictionary keys to access each category's poin
 
 Me:
 
-I want users to be able to organize the resorts by highest overall score, closest distance, lowest ticket price, and best weather. I know Python has a sorted() function, but I am confused about how to tell it which information to sort by. Can you explain how that works without writing the whole section for me?
+I want users to be able to organize the resorts by highest overall score, closest distance, lowest ticket price, and best weather. I know Python has a sorted function but I am confused about how to tell it which information to sort by. Can you explain how that works without writing the thign of code for me
 
 ChatGPT:
 
@@ -54,7 +54,7 @@ For your project, you could use a different sorting function depending on which 
 
 Me:
 
-I also want to add a button that only shows resorts with good snow conditions. I already have a snow score for every resort. How could I make the website go through the list and only display resorts that meet a certain score? I don't want to remove the other resorts from the original list because I want another button that brings all five back.
+I also want to add a button that only shows resorts with good snow conditions. I already have a snow score for every resort so how could I make the website go through the list and only display resorts that meet a certain score, i don't want to remove the other resorts from the original list because I want another button that brings all five back
 
 ChatGPT:
 
@@ -72,7 +72,7 @@ Your Show All Resorts button could simply turn off the filter and display the or
 
 Me:
 
-I am using Drafter to make my website. I have buttons for sorting resorts, filtering by snow conditions, and viewing individual resort details. I am confused about how the buttons communicate with the different functions in my program. I also have a State dataclass. Can you explain what the state is doing and how the buttons connect to the routes?
+I am using Drafter to make my website and i have buttons for sorting resorts, filtering by snow conditions, and viewing individual resort details but i am confused about how the buttons communicate with the different functions in my program i also have a state dataclass can you explain what the state is doing and how the buttons connect to the routes?
 
 ChatGPT:
 
